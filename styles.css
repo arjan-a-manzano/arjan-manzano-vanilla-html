@@ -1792,3 +1792,38 @@ p {
 .education--college-list__mobile {
   grid-row-start: 5;
 }
+
+
+
+
+.awards-logo__mobile {
+  grid-row-start: 2;
+}
+
+.awards-years {
+  display: flex;
+  align-items: end;
+}
+
+.awards-years__mobile {
+  grid-row-start: 2;
+  grid-column-start: -5;
+  grid-column-end: span 3;
+  transform: translateY(8px);
+}
+
+.awards-grade-eleven-subtitle__mobile {
+  grid-row-start: 3;
+}
+
+.awards-grade-eleven-list__mobile {
+  grid-row-start: 3;
+}
+
+.awards-grade-twelve-subtitle__mobile {
+  grid-row-start: 4;
+}
+
+.awards-grade-twelve-list__mobile {
+  grid-row-start: 4;
+}
