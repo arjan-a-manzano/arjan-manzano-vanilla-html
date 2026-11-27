@@ -1827,3 +1827,78 @@ p {
 .awards-grade-twelve-list__mobile {
   grid-row-start: 4;
 }
+
+
+
+
+
+.portfolio--section-title__mobile {
+  grid-row-start: 1;
+}
+
+.portfolio--carousel__mobile {
+  width: calc(100vw - calc((var(--outer-border-width-mobile) + 1px) * 2));
+  margin-left: 50%;
+  transform: translateX(-49.75%);
+  column-gap: 8px;
+}
+
+.portfolio--carousel-image__mobile {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  width: 90vw;
+  flex-shrink: 0;
+}
+
+.portfolio--society-carousel__mobile {
+  grid-row-start: 2;
+}
+
+.portfolio--society-title__mobile {
+  grid-row-start: 3;
+}
+
+.portfolio--society-description__mobile {
+  grid-row-start: 4;
+}
+
+.portfolio--metadata__mobile {
+  grid-row-end: span 4;
+  grid-column: 1 / -1;
+}
+
+.portfolio--society-metadata__mobile {
+  grid-row-start: 5;
+}
+
+.portfolio--society-date-subtitle__mobile {
+  grid-row-start: 1;
+}
+
+.portfolio--society-type-subtitle__mobile {
+  grid-row-start: 1;
+}
+
+.portfolio--society-date-content__mobile {
+  grid-row-start: 2;
+}
+
+.portfolio--society-type-content__mobile {
+  grid-row-start: 2;
+}
+
+.portfolio--society-role-subtitle__mobile {
+  grid-row-start: 3;
+}
+
+.portfolio--society-stack-subtitle__mobile {
+  grid-row-start: 3;
+}
+
+.portfolio--society-role-content__mobile {
+  grid-row-start: 4;
+}
+
+.portfolio--society-stack-content__mobile {
+  grid-row-start: 4;
+}
