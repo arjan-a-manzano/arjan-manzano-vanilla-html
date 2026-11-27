@@ -1796,6 +1796,10 @@ p {
 
 
 
+.awards-section-title__mobile {
+  grid-row-start: 1;
+}
+
 .awards-logo__mobile {
   grid-row-start: 2;
 }
