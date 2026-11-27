@@ -1677,3 +1677,10 @@ p {
   justify-self: center;
   line-height: 0.9;
 }
+
+.tagline--text__mobile {
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: var(--inner-grid-full-span-mobile);
+  margin-top: var(--three-row-mobile);
+  margin-bottom: var(--three-row-mobile);
+}
