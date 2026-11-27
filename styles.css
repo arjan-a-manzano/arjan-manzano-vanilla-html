@@ -1710,3 +1710,55 @@ p {
   margin-top: var(--three-row-mobile);
   margin-bottom: var(--three-row-mobile);
 }
+
+.skills--section-title__mobile {
+  grid-row-start: 1;
+}
+
+.skills--personal-title__mobile {
+  grid-row-start: 2;
+}
+
+.skills--personal-list__mobile {
+  grid-row-start: 2;
+}
+
+.skills--interpersonal-title__mobile {
+  grid-row-start: 3;
+}
+
+.skills--interpersonal-list__mobile {
+  grid-row-start: 3;
+}
+
+.skills--technologies-title__mobile {
+  grid-row-start: 4;
+}
+
+.skills--technologies-list__mobile {
+  grid-row-start: 4;
+}
+
+.skills--programming-tools-title__mobile {
+  grid-row-start: 5;
+}
+
+.skills--programming-tools-list__mobile {
+  grid-row-start: 5;
+}
+
+.skills--design-tools-title__mobile {
+  grid-row-start: 6;
+}
+
+.skills--design-tools-list__mobile {
+  grid-row-start: 6;
+}
+
+.skills--systems-title__mobile {
+  grid-row-start: 7;
+}
+
+.skills--systems-list__mobile {
+  grid-row-start: 7;
+}
