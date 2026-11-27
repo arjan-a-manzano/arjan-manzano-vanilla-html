@@ -1656,6 +1656,26 @@ p {
 
 
 
+
+.col-span-inner-grid-full-mobile {
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: var(--inner-grid-full-span-mobile);
+}
+
+.col-span-inner-grid-left-mobile {
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: var(--inner-grid-half-span-mobile);
+}
+
+.col-span-inner-grid-right-mobile {
+  grid-column-start: var(--inner-grid-right-start-column-mobile);
+  grid-column-end: var(--inner-grid-half-span-mobile);
+}
+
+
+
+
+
 .list-reduced-indent {
   padding-left: 20px;
 }
