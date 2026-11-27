@@ -403,6 +403,15 @@
   --four-row-mobile: calc((var(--inner-grid-column-width-mobile) * 4) + (var(--inner-grid-gap-mobile) * 4));
   --five-row-mobile: calc((var(--inner-grid-column-width-mobile) * 5) + (var(--inner-grid-gap-mobile) * 5));
   --six-row-mobile: calc((var(--inner-grid-column-width-mobile) * 6) + (var(--inner-grid-gap-mobile) * 6));
+
+
+
+
+  --inner-grid-full-span-mobile: span 10;
+  --inner-grid-half-span-mobile: span 5;
+
+  --inner-grid-left-start-column-mobile: 2;
+  --inner-grid-right-start-column-mobile: 7;
 }
 
 
@@ -1661,4 +1670,11 @@ p {
   background-repeat: no-repeat;
   min-height: 667px;
   /* NOTE: no need for media query variant for min-height */
+}
+
+.hero--name {
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: var(--inner-grid-full-span-mobile);
+  justify-self: center;
+  line-height: 0.9;
 }
