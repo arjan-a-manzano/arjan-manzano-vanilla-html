@@ -419,8 +419,8 @@ h1 {
   font-size: var(--text-3xl);
   font-weight: bold;
   line-height: var(--line-height-3xl);
-  margin-top: var(--margin-top-h1);
-  margin-bottom: var(--margin-bottom-h1);
+  /* margin-top: var(--margin-top-h1);
+  margin-bottom: var(--margin-bottom-h1); */
   width: fit-content;
   max-width: var(--max-width-text);
 }
@@ -429,8 +429,8 @@ h2 {
   font-size: var(--text-2xl);
   font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-2xl);
-  margin-top: var(--margin-top-h2);
-  margin-bottom: var(--margin-bottom-h2);
+  /* margin-top: var(--margin-top-h2);
+  margin-bottom: var(--margin-bottom-h2); */
   width: fit-content;
   max-width: var(--max-width-text);
 }
@@ -439,8 +439,8 @@ h3 {
   font-size: var(--text-xl);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-xl);
-  margin-top: var(--margin-top-h3);
-  margin-bottom: var(--margin-bottom-h3);
+  /* margin-top: var(--margin-top-h3);
+  margin-bottom: var(--margin-bottom-h3); */
   width: fit-content;
   max-width: var(--max-width-text);
 }
@@ -449,8 +449,8 @@ h4 {
   font-size: var(--text-lg);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-xl);
-  margin-top: var(--margin-top-h4);
-  margin-bottom: var(--margin-bottom-h4);
+  /* margin-top: var(--margin-top-h4);
+  margin-bottom: var(--margin-bottom-h4); */
   width: fit-content;
   max-width: var(--max-width-text);
 }
@@ -458,8 +458,8 @@ h4 {
 p {
   font-size: var(--text-base);
   line-height: var(--line-height-base);
-  margin-top: var(--margin-top-p);
-  margin-bottom: var(--margin-bottom-p);
+  /* margin-top: var(--margin-top-p);
+  margin-bottom: var(--margin-bottom-p); */
   width: fit-content;
   max-width: var(--max-width-text);
 }
