@@ -1979,3 +1979,22 @@ p {
 .contacts--github-title__mobile {
   grid-row-start: 9;
 }
+
+
+
+
+
+.footer--navlinks__mobile {
+  grid-row-start: 1;
+  grid-template-columns: repeat(auto-fill, minmax(30%, auto));
+  justify-items: center;
+  row-gap: 16px;
+}
+
+.footer--logo__mobile {
+  grid-row-start: 2;
+}
+
+.footer--disclosure__mobile {
+  grid-row-start: 3;
+}
