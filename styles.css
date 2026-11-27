@@ -1902,3 +1902,80 @@ p {
 .portfolio--society-stack-content__mobile {
   grid-row-start: 4;
 }
+
+
+
+
+
+.contacts--section-title__mobile {
+  grid-row-start: 1;
+}
+
+.contacts--email-container__mobile {
+  grid-row-start: 2;
+  grid-row-end: span 4;
+  grid-column: 1 / -1;
+}
+
+.email-container--line__mobile {
+  line-height: 0.75;
+  grid-column-end: span 10;
+}
+
+.email-container--line-one__mobile {
+  grid-row-start: 1;
+}
+
+.email-container--line-two__mobile {
+  grid-row-start: 2;
+}
+
+.email-container--line-three__mobile {
+  grid-row-start: 3;
+}
+
+.email-container--line-four__mobile {
+  grid-row-start: 4;
+}
+
+
+.contacts--email-instruction__mobile {
+  grid-row-start: 2;
+  grid-row-end: span 4;
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: span 4;
+}
+
+.contacts--resume-icon {
+  grid-column-start: 11;
+  grid-column-end: span 1;
+}
+
+.contacts--resume-icon__mobile {
+  grid-row-start: 6;
+}
+
+.contacts--resume-title__mobile {
+  grid-row-start: 7;
+}
+
+.contacts--linkedin-icon {
+  grid-column-start: 11;
+  grid-column-end: span 1;
+}
+
+.contacts--linkedin-icon__mobile {
+  grid-row-start: 8;
+}
+
+.contacts--linkedin-title__mobile {
+  grid-row-start: 9;
+}
+
+.contacts--github-icon__mobile {
+  grid-row-start: 8;
+}
+
+.contacts--github-title__mobile {
+  grid-row-start: 9;
+}
