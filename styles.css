@@ -1762,3 +1762,33 @@ p {
 .skills--systems-list__mobile {
   grid-row-start: 7;
 }
+
+.education--section-title__mobile {
+  grid-row-start: 1;
+}
+
+.education--shs-logo__mobile {
+  grid-row-start: 2;
+}
+
+.education--shs-subtitle__mobile {
+  grid-row-start: 3;
+}
+
+.education--shs-list__mobile {
+  grid-row-start: 3;
+}
+
+.education--college-logo__mobile {
+  grid-row-start: 4;
+  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-end: span 7;
+}
+
+.education--college-subtitle__mobile {
+  grid-row-start: 5;
+}
+
+.education--college-list__mobile {
+  grid-row-start: 5;
+}
