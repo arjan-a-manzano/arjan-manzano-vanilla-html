@@ -412,6 +412,12 @@
 
   --inner-grid-left-start-column: 2;
   --inner-grid-right-start-column: 7;
+
+
+
+  --inner-grid-vertical-pad-one-row: calc(var(--inner-grid-padding) + var(--one-row));
+  --inner-grid-vertical-pad-two-row: calc(var(--inner-grid-padding) + var(--two-row));
+  --inner-grid-vertical-pad-three-row: calc(var(--inner-grid-padding) + var(--three-row));
 }
 
 
@@ -1644,6 +1650,11 @@ p {
   grid-auto-rows: auto;
   gap: var(--inner-grid-gap);
   padding: var(--inner-grid-padding)
+}
+
+  .inner-grid--skills {
+    /* padding-top: var(--inner-grid-vertical-pad-one-row); */
+    padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
 
