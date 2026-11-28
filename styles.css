@@ -1691,23 +1691,6 @@ p {
   padding-top: var(--six-row);
 }
 
-/* Bottom */
-.skip-one-row-mobile {
-  padding-top: var(--three-row-mobile);
-}
-
-.skip-four-row-mobile {
-  padding-top: var(--four-row-mobile);
-}
-
-.skip-five-row-mobile {
-  padding-top: var(--five-row-mobile);
-}
-
-.skip-six-row-mobile {
-  padding-top: var(--six-row-mobile);
-}
-
 
 /* ------------------------------------------------------------------------
    REFACTOR: MOVING TO MEDIA QUERIES
