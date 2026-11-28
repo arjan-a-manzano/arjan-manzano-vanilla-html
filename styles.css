@@ -2119,6 +2119,17 @@ p {
 
     --inner-grid-left-start-column: 3;
     --inner-grid-right-start-column: 8;
+
+    --inner-grid-padded-left-start-column: calc(var(--inner-grid-left-start-column) + 1);
+    --inner-grid-padded-right-start-column: calc(var(--inner-grid-right-start-column) + 1);
+  }
+
+  .col-span-inner-grid-padded-left-tablet {
+    grid-column-start: var(--inner-grid-padded-left-start-column);
+  }
+
+  .col-span-inner-grid-padded-right-tablet {
+    grid-column-start: var(--inner-grid-padded-right-start-column);
   }
 
   .hero--main-container {
