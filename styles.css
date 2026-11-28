@@ -375,11 +375,11 @@
    INNER GRID MOBILE VALUES
    ------------------------------------------------------------------------ */
 
-  --subcolumns-mobile: 12;
-  --outer-border-width-mobile: 8px;
-  --inner-grid-padding-mobile: 8px;
-  --total-padding-mobile: calc(calc(var(--outer-border-width-mobile) + var(--inner-grid-padding-mobile)) * 2);
-  --inner-grid-gap-mobile: 4px;
+  --subcolumns: 12;
+  --outer-border-width: 8px;
+  --inner-grid-padding: 8px;
+  --total-padding: calc(calc(var(--outer-border-width) + var(--inner-grid-padding)) * 2);
+  --inner-grid-gap: 4px;
 
   /* NOTE: inspo from https://stackoverflow.com/questions/76903943/css-grid-layout-square-cells */
   /* NOTE: in calc nest, horizontal padding and outer horizontal grid border width is accounted for */
@@ -395,23 +395,23 @@
     4. "inner grid area without gaps": Subtract inner grid area by total gaps width
     5. "inner-grid-column-width": Divide inner grid area without gaps by number of subcolumns
   */
-  --inner-grid-column-width-mobile: calc(calc((100vw - var(--total-padding-mobile)) - var(--subcolumns-mobile) * var(--inner-grid-gap-mobile)) / var(--subcolumns-mobile));
+  --inner-grid-column-width: calc(calc((100vw - var(--total-padding)) - var(--subcolumns) * var(--inner-grid-gap)) / var(--subcolumns));
 
-  --one-row-mobile: calc((var(--inner-grid-column-width-mobile) * 1) + (var(--inner-grid-gap-mobile) * 1));
-  --two-row-mobile: calc((var(--inner-grid-column-width-mobile) * 2) + (var(--inner-grid-gap-mobile) * 2));
-  --three-row-mobile: calc((var(--inner-grid-column-width-mobile) * 3) + (var(--inner-grid-gap-mobile) * 3));
-  --four-row-mobile: calc((var(--inner-grid-column-width-mobile) * 4) + (var(--inner-grid-gap-mobile) * 4));
-  --five-row-mobile: calc((var(--inner-grid-column-width-mobile) * 5) + (var(--inner-grid-gap-mobile) * 5));
-  --six-row-mobile: calc((var(--inner-grid-column-width-mobile) * 6) + (var(--inner-grid-gap-mobile) * 6));
-
-
+  --one-row: calc((var(--inner-grid-column-width) * 1) + (var(--inner-grid-gap) * 1));
+  --two-row: calc((var(--inner-grid-column-width) * 2) + (var(--inner-grid-gap) * 2));
+  --three-row: calc((var(--inner-grid-column-width) * 3) + (var(--inner-grid-gap) * 3));
+  --four-row: calc((var(--inner-grid-column-width) * 4) + (var(--inner-grid-gap) * 4));
+  --five-row: calc((var(--inner-grid-column-width) * 5) + (var(--inner-grid-gap) * 5));
+  --six-row: calc((var(--inner-grid-column-width) * 6) + (var(--inner-grid-gap) * 6));
 
 
-  --inner-grid-full-span-mobile: span 10;
+
+
+  --inner-grid-full-span: span 10;
   --inner-grid-half-span-mobile: span 5;
 
-  --inner-grid-left-start-column-mobile: 2;
-  --inner-grid-right-start-column-mobile: 7;
+  --inner-grid-left-start-column: 2;
+  --inner-grid-right-start-column: 7;
 }
 
 
@@ -1600,7 +1600,7 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-   .grid-border-side-mobile {
+   .grid-border-side {
     border-top-width: 2px;
     border-top-style: solid;
   
@@ -1608,7 +1608,7 @@ p {
     border-bottom-style: solid;
   }
   
-  .grid-border-vertical-mobile {
+  .grid-border-vertical {
     border-left-width: 2px;
     border-left-style: solid;
   
@@ -1638,12 +1638,12 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.inner-grid__mobile {
-  grid-template-columns: repeat(var(--subcolumns-mobile), var(--inner-grid-column-width-mobile));
+.inner-grid {
+  grid-template-columns: repeat(var(--subcolumns), var(--inner-grid-column-width));
   grid-template-rows: auto;
   grid-auto-rows: auto;
-  gap: var(--inner-grid-gap-mobile);
-  padding: var(--inner-grid-padding-mobile)
+  gap: var(--inner-grid-gap);
+  padding: var(--inner-grid-padding)
 }
 
 
@@ -1656,15 +1656,32 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
+.skip-one-row {
+  padding-top: var(--one-row);
+}
+
+.skip-two-row {
+  padding-top: var(--two-row);
+}
+
+.skip-three-row {
+  padding-top: var(--three-row);
+}
+
+.skip-four-row {
+  padding-top: var(--four-row);
+}
+
+.skip-five-row {
+  padding-top: var(--five-row);
+}
+
+.skip-six-row {
+  padding-top: var(--six-row);
+}
+
+/* Bottom */
 .skip-one-row-mobile {
-  padding-top: var(--one-row-mobile);
-}
-
-.skip-two-row-mobile {
-  padding-top: var(--two-row-mobile);
-}
-
-.skip-three-row-mobile {
   padding-top: var(--three-row-mobile);
 }
 
@@ -1681,23 +1698,24 @@ p {
 }
 
 
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
-
-
-.col-span-inner-grid-full-mobile {
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
-  grid-column-end: var(--inner-grid-full-span-mobile);
+.col-span-inner-grid-full {
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: var(--inner-grid-full-span);
 }
 
+/* NOTE: not specifically for tablet and desktop anymore */
 .col-span-inner-grid-left-mobile {
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: var(--inner-grid-half-span-mobile);
 }
 
 .col-span-inner-grid-right-mobile {
-  grid-column-start: var(--inner-grid-right-start-column-mobile);
-  grid-column-end: var(--inner-grid-half-span-mobile);
-}
+  grid-column-start: var(--inner-grid-right-start-column);
+  grid-column-end: var(--inner-grid-half-span-mobile); }
 
 
 
@@ -1729,8 +1747,8 @@ p {
 
 .grid-border-design--container {
   /* NOTE: can override this with respective device-specific media queries, no need for separate classes */
-  grid-template-columns: 8px 1fr 8px;
-  grid-template-rows: 8px 1fr 8px;
+  grid-template-columns: var(--outer-border-width) 1fr var(--outer-border-width);
+  grid-template-rows: var(--outer-border-width) 1fr var(--outer-border-width);
 }
 
 .hero--main-container {
@@ -1742,8 +1760,8 @@ p {
 }
 
 .hero--name {
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
-  grid-column-end: var(--inner-grid-full-span-mobile);
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: var(--inner-grid-full-span);
   justify-self: center;
   line-height: 0.9;
 }
@@ -1753,10 +1771,10 @@ p {
    ------------------------------------------------------------------------ */
 
 .tagline--text__mobile {
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
-  grid-column-end: var(--inner-grid-full-span-mobile);
-  margin-top: var(--three-row-mobile);
-  margin-bottom: var(--three-row-mobile);
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: var(--inner-grid-full-span);
+  margin-top: var(--three-row);
+  margin-bottom: var(--three-row);
 }
 
 /* ------------------------------------------------------------------------
@@ -1841,7 +1859,7 @@ p {
 
 .education--college-logo__mobile {
   grid-row-start: 4;
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: span 7;
 }
 
@@ -1911,7 +1929,7 @@ p {
 }
 
 .portfolio--carousel__mobile {
-  width: calc(100vw - calc((var(--outer-border-width-mobile) + 1px) * 2));
+  width: calc(100vw - calc((var(--outer-border-width) + 1px) * 2));
   margin-left: 50%;
   transform: translateX(-49.75%);
   column-gap: 8px;
@@ -2020,7 +2038,7 @@ p {
 .contacts--email-instruction__mobile {
   grid-row-start: 2;
   grid-row-end: span 4;
-  grid-column-start: var(--inner-grid-left-start-column-mobile);
+  grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: span 4;
 }
 
