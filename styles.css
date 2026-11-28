@@ -415,9 +415,9 @@
 
 
 
-  --inner-grid-vertical-pad-one-row: calc(var(--inner-grid-padding) + var(--one-row));
-  --inner-grid-vertical-pad-two-row: calc(var(--inner-grid-padding) + var(--two-row));
-  --inner-grid-vertical-pad-three-row: calc(var(--inner-grid-padding) + var(--three-row));
+  --inner-grid-vertical-pad-one-row: calc(var(--inner-grid-padding) + var(--one-row) + var(--inner-grid-gap));
+  --inner-grid-vertical-pad-two-row: calc(var(--inner-grid-padding) + var(--two-row) + calc(var(--inner-grid-gap) * 2));
+  --inner-grid-vertical-pad-three-row: calc(var(--inner-grid-padding) + var(--three-row) + calc(var(--inner-grid-gap) * 3));
 }
 
 
