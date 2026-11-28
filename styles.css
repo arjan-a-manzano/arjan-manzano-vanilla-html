@@ -664,7 +664,13 @@ p {
   grid-template-rows: auto;
 } */
 
+.grid-rows-subgrid {
+  grid-template-rows: subgrid;
+}
 
+.grid-cols-subgrid {
+  grid-template-columns: subgrid;
+}
 
 /* ==========================================================================
    GRID CELL SIZE (SPAN) UTILITIES
