@@ -1652,12 +1652,15 @@ p {
   padding: var(--inner-grid-padding)
 }
 
-  .inner-grid--skills {
-    padding-top: var(--inner-grid-vertical-pad-one-row);
-    padding-bottom: var(--inner-grid-vertical-pad-one-row);
+.inner-grid--skills {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
-
+.inner-grid--education {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-one-row);
+}
 
 /* ==========================================================================
    INNER GRID
