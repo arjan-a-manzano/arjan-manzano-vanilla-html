@@ -2098,3 +2098,24 @@ p {
 .footer--disclosure {
   grid-row-start: 3;
 }
+
+@media screen and (min-width: 768px) {
+  :root {
+    --subcolumns: 16;
+    --inner-grid-gap: 8px;
+
+    --inner-grid-full-span: span 12;
+
+    --inner-grid-left-start-column: 3;
+    --inner-grid-right-start-column: 8;
+  }
+
+  .hero--main-container {
+    background-position-y: 35%;
+    min-height: 1024px;
+  }
+
+  .hero--name {
+    padding-top: var(--two-row);
+  }
+}
