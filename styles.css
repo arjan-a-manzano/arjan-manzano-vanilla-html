@@ -1691,9 +1691,22 @@ p {
 
 
 
+.hyphens-auto {
+  hyphens: auto;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+
+
+
+
 .list-reduced-indent {
   padding-left: 20px;
 }
+
 
 
 
