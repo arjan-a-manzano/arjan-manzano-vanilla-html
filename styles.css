@@ -1662,6 +1662,11 @@ p {
   padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
+.inner-grid--awards {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-one-row);
+}
+
 /* ==========================================================================
    INNER GRID
    ========================================================================== */
