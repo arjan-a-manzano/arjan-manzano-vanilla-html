@@ -1763,6 +1763,7 @@ p {
   background-size: cover;
   background-repeat: no-repeat;
   min-height: 667px;
+  background-position-y: 35%;
   /* NOTE: no need for media query variant for min-height */
 }
 
@@ -2111,7 +2112,7 @@ p {
   grid-row-start: 3;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 640px) {
   :root {
     --subcolumns: 16;
     --inner-grid-gap: 8px;
@@ -2134,8 +2135,11 @@ p {
   }
 
   .hero__main-container {
-    background-position-y: 35%;
-    min-height: 1024px;
+    background-image: url(/hero/Arjan-Hero-Tablet_Desktop.webp);
+    background-position-x: 40%;
+    background-position-y: 50%;
+    min-height: 375px;
+    max-height: 768px;
   }
 
   .hero__name {
@@ -2174,5 +2178,14 @@ p {
   .contacts__github-title {
     grid-column-start: -9;
     grid-column-end: span 4;
+  }
+}
+
+@media only screen and (min-width: 768px) and (orientation: portrait) {
+  .hero__main-container {
+    background-image: url(hero/Arjan-Hero-Mobile.webp);
+    background-position-x: 0%;
+    background-position-y: 35%;
+    min-height: 1024px;
   }
 }
