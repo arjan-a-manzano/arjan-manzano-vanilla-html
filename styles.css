@@ -1653,7 +1653,7 @@ p {
 }
 
   .inner-grid--skills {
-    /* padding-top: var(--inner-grid-vertical-pad-one-row); */
+    padding-top: var(--inner-grid-vertical-pad-one-row);
     padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
