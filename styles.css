@@ -2060,27 +2060,32 @@ p {
 
 .contacts__resume-title {
   grid-row-start: 7;
+  grid-column-start: 8;
+  grid-column-end: span 4;
 }
 
 .contacts__linkedin-icon {
+  grid-row-start: 8;
   grid-column-start: 11;
   grid-column-end: span 1;
 }
 
-.contacts__linkedin-icon {
-  grid-row-start: 8;
-}
-
 .contacts__linkedin-title {
   grid-row-start: 9;
+  grid-column-start: 8;
+  grid-column-end: span 4;
 }
 
 .contacts__github-icon {
   grid-row-start: 8;
+  grid-column-start: 7;
+  grid-column-end: span 1;
 }
 
 .contacts__github-title {
   grid-row-start: 9;
+  grid-column-start: 4;
+  grid-column-end: span 4;
 }
 
 
@@ -2135,5 +2140,39 @@ p {
 
   .hero__name {
     padding-top: var(--two-row);
+  }
+
+  .contacts__email-container {
+    grid-row-start: 1;
+  }
+
+  .contacts__resume-icon {
+    grid-column-start: -3;
+    grid-column-end: span 1;
+  }
+
+  .contacts__resume-title {
+    grid-column-start: -6;
+    grid-column-end: span 4;
+  }
+
+  .contacts__linkedin-icon {
+    grid-column-start: -3;
+    grid-column-end: span 1;
+  }
+
+  .contacts__linkedin-title {
+    grid-column-start: -6;
+    grid-column-end: span 4;
+  }
+
+  .contacts__github-icon {
+    grid-column-start: -6;
+    grid-column-end: span 1;
+  }
+
+  .contacts__github-title {
+    grid-column-start: -9;
+    grid-column-end: span 4;
   }
 }
