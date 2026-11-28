@@ -1770,7 +1770,7 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.tagline--text__mobile {
+.tagline--text {
   grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: var(--inner-grid-full-span);
   margin-top: var(--three-row);
@@ -1781,55 +1781,55 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.skills--section-title__mobile {
+.skills--section-title {
   grid-row-start: 1;
 }
 
-.skills--personal-title__mobile {
+.skills--personal-title {
   grid-row-start: 2;
 }
 
-.skills--personal-list__mobile {
+.skills--personal-list {
   grid-row-start: 2;
 }
 
-.skills--interpersonal-title__mobile {
+.skills--interpersonal-title {
   grid-row-start: 3;
 }
 
-.skills--interpersonal-list__mobile {
+.skills--interpersonal-list {
   grid-row-start: 3;
 }
 
-.skills--technologies-title__mobile {
+.skills--technologies-title {
   grid-row-start: 4;
 }
 
-.skills--technologies-list__mobile {
+.skills--technologies-list {
   grid-row-start: 4;
 }
 
-.skills--programming-tools-title__mobile {
+.skills--programming-tools-title {
   grid-row-start: 5;
 }
 
-.skills--programming-tools-list__mobile {
+.skills--programming-tools-list {
   grid-row-start: 5;
 }
 
-.skills--design-tools-title__mobile {
+.skills--design-tools-title {
   grid-row-start: 6;
 }
 
-.skills--design-tools-list__mobile {
+.skills--design-tools-list {
   grid-row-start: 6;
 }
 
-.skills--systems-title__mobile {
+.skills--systems-title {
   grid-row-start: 7;
 }
 
-.skills--systems-list__mobile {
+.skills--systems-list {
   grid-row-start: 7;
 }
 
@@ -1841,33 +1841,33 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.education--section-title__mobile {
+.education--section-title {
   grid-row-start: 1;
 }
 
-.education--shs-logo__mobile {
+.education--shs-logo {
   grid-row-start: 2;
 }
 
-.education--shs-subtitle__mobile {
+.education--shs-subtitle {
   grid-row-start: 3;
 }
 
-.education--shs-list__mobile {
+.education--shs-list {
   grid-row-start: 3;
 }
 
-.education--college-logo__mobile {
+.education--college-logo {
   grid-row-start: 4;
   grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: span 7;
 }
 
-.education--college-subtitle__mobile {
+.education--college-subtitle {
   grid-row-start: 5;
 }
 
-.education--college-list__mobile {
+.education--college-list {
   grid-row-start: 5;
 }
 
@@ -1879,11 +1879,11 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.awards-section-title__mobile {
+.awards-section-title {
   grid-row-start: 1;
 }
 
-.awards-logo__mobile {
+.awards-logo {
   grid-row-start: 2;
 }
 
@@ -1893,26 +1893,26 @@ p {
   align-items: end;
 }
 
-.awards-years__mobile {
+.awards-years {
   grid-row-start: 2;
   grid-column-start: -5;
   grid-column-end: span 3;
   transform: translateY(8px);
 }
 
-.awards-grade-eleven-subtitle__mobile {
+.awards-grade-eleven-subtitle {
   grid-row-start: 3;
 }
 
-.awards-grade-eleven-list__mobile {
+.awards-grade-eleven-list {
   grid-row-start: 3;
 }
 
-.awards-grade-twelve-subtitle__mobile {
+.awards-grade-twelve-subtitle {
   grid-row-start: 4;
 }
 
-.awards-grade-twelve-list__mobile {
+.awards-grade-twelve-list {
   grid-row-start: 4;
 }
 
@@ -1924,74 +1924,74 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.portfolio--section-title__mobile {
+.portfolio--section-title {
   grid-row-start: 1;
 }
 
-.portfolio--carousel__mobile {
+.portfolio--carousel {
   width: calc(100vw - calc((var(--outer-border-width) + 1px) * 2));
   margin-left: 50%;
   transform: translateX(-49.75%);
   column-gap: 8px;
 }
 
-.portfolio--carousel-image__mobile {
+.portfolio--carousel-image {
   height: auto;
   aspect-ratio: 16 / 9;
   width: 90vw;
   flex-shrink: 0;
 }
 
-.portfolio--society-carousel__mobile {
+.portfolio--society-carousel {
   grid-row-start: 2;
 }
 
-.portfolio--society-title__mobile {
+.portfolio--society-title {
   grid-row-start: 3;
 }
 
-.portfolio--society-description__mobile {
+.portfolio--society-description {
   grid-row-start: 4;
 }
 
-.portfolio--metadata__mobile {
+.portfolio--metadata {
   grid-row-end: span 4;
   grid-column: 1 / -1;
 }
 
-.portfolio--society-metadata__mobile {
+.portfolio--society-metadata {
   grid-row-start: 5;
 }
 
-.portfolio--society-date-subtitle__mobile {
+.portfolio--society-date-subtitle {
   grid-row-start: 1;
 }
 
-.portfolio--society-type-subtitle__mobile {
+.portfolio--society-type-subtitle {
   grid-row-start: 1;
 }
 
-.portfolio--society-date-content__mobile {
+.portfolio--society-date-content {
   grid-row-start: 2;
 }
 
-.portfolio--society-type-content__mobile {
+.portfolio--society-type-content {
   grid-row-start: 2;
 }
 
-.portfolio--society-role-subtitle__mobile {
+.portfolio--society-role-subtitle {
   grid-row-start: 3;
 }
 
-.portfolio--society-stack-subtitle__mobile {
+.portfolio--society-stack-subtitle {
   grid-row-start: 3;
 }
 
-.portfolio--society-role-content__mobile {
+.portfolio--society-role-content {
   grid-row-start: 4;
 }
 
-.portfolio--society-stack-content__mobile {
+.portfolio--society-stack-content {
   grid-row-start: 4;
 }
 
@@ -2003,39 +2003,39 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.contacts--section-title__mobile {
+.contacts--section-title {
   grid-row-start: 1;
 }
 
-.contacts--email-container__mobile {
+.contacts--email-container {
   grid-row-start: 2;
   grid-row-end: span 4;
   grid-column: 1 / -1;
 }
 
-.email-container--line__mobile {
+.email-container--line {
   line-height: 0.75;
   grid-column-end: span 10;
 }
 
-.email-container--line-one__mobile {
+.email-container--line-one {
   grid-row-start: 1;
 }
 
-.email-container--line-two__mobile {
+.email-container--line-two {
   grid-row-start: 2;
 }
 
-.email-container--line-three__mobile {
+.email-container--line-three {
   grid-row-start: 3;
 }
 
-.email-container--line-four__mobile {
+.email-container--line-four {
   grid-row-start: 4;
 }
 
 
-.contacts--email-instruction__mobile {
+.contacts--email-instruction {
   grid-row-start: 2;
   grid-row-end: span 4;
   grid-column-start: var(--inner-grid-left-start-column);
@@ -2047,11 +2047,11 @@ p {
   grid-column-end: span 1;
 }
 
-.contacts--resume-icon__mobile {
+.contacts--resume-icon {
   grid-row-start: 6;
 }
 
-.contacts--resume-title__mobile {
+.contacts--resume-title {
   grid-row-start: 7;
 }
 
@@ -2060,19 +2060,19 @@ p {
   grid-column-end: span 1;
 }
 
-.contacts--linkedin-icon__mobile {
+.contacts--linkedin-icon {
   grid-row-start: 8;
 }
 
-.contacts--linkedin-title__mobile {
+.contacts--linkedin-title {
   grid-row-start: 9;
 }
 
-.contacts--github-icon__mobile {
+.contacts--github-icon {
   grid-row-start: 8;
 }
 
-.contacts--github-title__mobile {
+.contacts--github-title {
   grid-row-start: 9;
 }
 
@@ -2084,17 +2084,17 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
-.footer--navlinks__mobile {
+.footer--navlinks {
   grid-row-start: 1;
   grid-template-columns: repeat(auto-fill, minmax(30%, auto));
   justify-items: center;
   row-gap: 16px;
 }
 
-.footer--logo__mobile {
+.footer--logo {
   grid-row-start: 2;
 }
 
-.footer--disclosure__mobile {
+.footer--disclosure {
   grid-row-start: 3;
 }
