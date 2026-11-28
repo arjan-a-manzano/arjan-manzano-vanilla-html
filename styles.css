@@ -2189,3 +2189,44 @@ p {
     min-height: 1024px;
   }
 }
+
+@media screen and (min-width: 1024px) {
+  :root {
+    --total-padding-with-navbar: calc(
+      192px +
+      var(--inner-grid-padding) * 2 +
+      var(--outer-border-width)
+    );
+
+    --inner-grid-column-width: calc(
+      (
+        100cqw -
+        var(--total-padding-with-navbar) -
+        var(--subcolumns) * var(--inner-grid-gap)
+      ) / var(--subcolumns)
+    );
+    /* 🤖: cqw targets inner-grid instead of viewport width */
+
+    --inner-grid-full-span: span 12;
+  }
+
+  .grid-border-design__container {
+    grid-template-columns: 192px 1fr var(--outer-border-width);
+    grid-template-rows: var(--outer-border-width) 1fr var(--outer-border-width);
+  }
+
+  .inner-grid {
+    grid-template-columns: repeat(var(--subcolumns), var(--inner-grid-column-width));
+    grid-template-rows: auto;
+    grid-auto-rows: auto;
+    gap: var(--inner-grid-gap);
+    padding-left: var(--inner-grid-padding);
+    padding-right: var(--inner-grid-padding);
+
+  }
+
+  /* TODO: fix width of carousel container */
+  .portfolio__carousel {
+    display: none;
+  }
+}
