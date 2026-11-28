@@ -579,6 +579,10 @@ p {
   width: 100vw;
 }
 
+.w-auto {
+  width: auto;
+}
+
 .h-fit {
   height: fit-content;
 }
@@ -589,6 +593,10 @@ p {
 
 .h-dvh {
   height: 100dvh;
+}
+
+.h-auto {
+  height: auto;
 }
 
 
