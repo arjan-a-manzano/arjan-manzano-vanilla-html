@@ -1596,6 +1596,10 @@ p {
    CUSTOM GRID BORDER DESIGN
    ========================================================================== */
 
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
    .grid-border-side-mobile {
     border-top-width: 2px;
     border-top-style: solid;
@@ -1630,6 +1634,10 @@ p {
   padding: var(--inner-grid-padding-mobile)
 } */
 
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
 .inner-grid__mobile {
   grid-template-columns: repeat(var(--subcolumns-mobile), var(--inner-grid-column-width-mobile));
   grid-template-rows: auto;
@@ -1643,6 +1651,10 @@ p {
 /* ==========================================================================
    INNER GRID
    ========================================================================== */
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
 .skip-one-row-mobile {
   padding-top: var(--one-row-mobile);
@@ -1711,6 +1723,10 @@ p {
 
 
 
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
 .grid-border-design--container {
   /* NOTE: can override this with respective device-specific media queries, no need for separate classes */
   grid-template-columns: 8px 1fr 8px;
@@ -1732,12 +1748,20 @@ p {
   line-height: 0.9;
 }
 
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
 .tagline--text__mobile {
   grid-column-start: var(--inner-grid-left-start-column-mobile);
   grid-column-end: var(--inner-grid-full-span-mobile);
   margin-top: var(--three-row-mobile);
   margin-bottom: var(--three-row-mobile);
 }
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
 .skills--section-title__mobile {
   grid-row-start: 1;
@@ -1791,6 +1815,14 @@ p {
   grid-row-start: 7;
 }
 
+
+
+
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
 .education--section-title__mobile {
   grid-row-start: 1;
 }
@@ -1824,6 +1856,11 @@ p {
 
 
 
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
+
 .awards-section-title__mobile {
   grid-row-start: 1;
 }
@@ -1832,6 +1869,7 @@ p {
   grid-row-start: 2;
 }
 
+/* Not device specific */
 .awards-years {
   display: flex;
   align-items: end;
@@ -1863,6 +1901,10 @@ p {
 
 
 
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
 .portfolio--section-title__mobile {
   grid-row-start: 1;
@@ -1938,6 +1980,10 @@ p {
 
 
 
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
 .contacts--section-title__mobile {
   grid-row-start: 1;
@@ -2015,6 +2061,10 @@ p {
 
 
 
+
+/* ------------------------------------------------------------------------
+   REFACTOR: MOVING TO MEDIA QUERIES
+   ------------------------------------------------------------------------ */
 
 .footer--navlinks__mobile {
   grid-row-start: 1;
