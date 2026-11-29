@@ -1787,25 +1787,22 @@ p {
   /* NOTE: no need for media query variant for min-height */
 }
 
-.hero__name {
+.hero__logo {
+  color: var(--arjan-orange-primary);
+  padding-top: var(--inner-grid-vertical-pad-one-row);
   grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: var(--inner-grid-full-span);
-  justify-self: center;
   line-height: 0.9;
 }
 
 .hero__proposition {
-  font-size: var(--text-lg);
+  font-size: var(--text-base);
   font-weight: bold;
   line-height: var(--line-height-xl);
-  grid-column-start: 2;
-  grid-column-end: span 6;
-  padding-top: var(--inner-grid-vertical-pad-one-row);
-  width: 90%;
-}
-
-.hero__proposition span {
-  white-space: nowrap;
+  grid-row-start: 2;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: var(--inner-grid-full-span);
+  max-width: 90%;
 }
 
 /* ------------------------------------------------------------------------
@@ -2408,6 +2405,10 @@ body {
     grid-auto-rows: auto;
   }
 
+  .hero__logo {
+    display: none;
+  }
+
   .navbar__inner-content {
     border-left-style: none;
     padding: 16px;
@@ -2439,17 +2440,17 @@ body {
     max-height: 388px;
   }
 
-  .inner-grid {
-    grid-template-columns: repeat(var(--subcolumns), var(--inner-grid-column-width));
-    grid-template-rows: auto;
-    grid-auto-rows: auto;
-    gap: var(--inner-grid-gap);
-    padding-left: var(--inner-grid-padding);
-    padding-right: var(--inner-grid-padding);
 
+
+  .hero__proposition {
+    display: flex;
+    align-items: end;
+    padding-bottom: var(--inner-grid-vertical-pad-one-row);
+    grid-row-start: 1;
+    grid-column-start: 2;
   }
 
-    .portfolio__carousel {
+  .portfolio__carousel {
     column-gap: 16px;
   }
 
