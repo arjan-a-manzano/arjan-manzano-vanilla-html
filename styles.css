@@ -2433,4 +2433,30 @@ p {
     padding-top: 0;
     grid-column-start: 8;
   }
+
+
+
+  .contacts__resume-icon {
+    grid-column-start: -5;
+  }
+
+  .contacts__resume-title {
+    grid-column-start: -8;
+  }
+
+  .contacts__linkedin-icon {
+    grid-column-start: -5;
+  }
+
+  .contacts__linkedin-title {
+    grid-column-start: -8;
+  }
+
+  .contacts__github-icon {
+    grid-column-start: -9;
+  }
+
+  .contacts__github-title {
+    grid-column-start: -12;
+  }
 }
