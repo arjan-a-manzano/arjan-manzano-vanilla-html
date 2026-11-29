@@ -2281,6 +2281,13 @@ p {
     grid-row-start: 3;
   }
 
+  .portfolio__carousel {
+    column-gap: 16px;
+  }
+
+  .portfolio__carousel-image {
+    width: 75vw;
+  }
 
   .contacts__email-container {
     grid-row-start: 1;
@@ -2359,6 +2366,14 @@ p {
     padding-left: var(--inner-grid-padding);
     padding-right: var(--inner-grid-padding);
 
+  }
+
+    .portfolio__carousel {
+    column-gap: 16px;
+  }
+
+  .portfolio__carousel-image {
+    width: 60vw;
   }
 }
 
@@ -2533,6 +2548,10 @@ p {
     flex-direction: column;
     grid-column-start: 24;
     grid-column-end: span 5;
+  }
+
+  .portfolio__carousel-image {
+    width: 60vw;
   }
 
   .portfolio__title {
