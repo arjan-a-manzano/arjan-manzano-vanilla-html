@@ -1836,11 +1836,16 @@ p {
   padding-bottom: 4px;
 }
 
-.about-subtitle__personality {
-  margin-top: var(--one-row);
+.about__personality {
+  padding-top: 32px;
   grid-row-start: 5;
+  grid-row-end: span 1;
   grid-column-start: var(--inner-grid-left-start-column);
-  grid-column-end: 5;
+  grid-column-end: span 8;
+  row-gap: var(--inner-grid-gap);
+}
+
+.about-subtitle__personality {
   background-color: var(--arjan-orange-primary);
   border-width: 2px;
   border-left-width: 4px;
@@ -1851,9 +1856,6 @@ p {
 
 .about__text--personality {
   padding-top: 4px;
-  grid-row-start: 6;
-  grid-column-start: var(--inner-grid-left-start-column);
-  grid-column-end: span 8;
 }
 
 .about__text--personality > ul > * {
