@@ -2303,4 +2303,20 @@ p {
     grid-row-start: 4;
     grid-column-start: 24;
   }
+
+  .education__college-logo {
+    grid-row-start: 2;
+    grid-column-start: 19;
+    grid-column-end: span 7;
+  }
+  
+  .education__college-subtitle {
+    grid-row-start: 3;
+    grid-column-start: 19;
+  }
+  
+  .education__college-list {
+    grid-row-start: 3;
+    grid-column-start: 24;
+  }
 }
