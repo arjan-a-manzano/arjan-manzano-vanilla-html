@@ -1652,6 +1652,11 @@ p {
   padding: var(--inner-grid-padding)
 }
 
+.inner-grid--about {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: 0;
+}
+
 .inner-grid--skills {
   padding-top: var(--inner-grid-vertical-pad-one-row);
   padding-bottom: var(--inner-grid-vertical-pad-one-row);
@@ -1793,6 +1798,87 @@ p {
   grid-column-end: var(--inner-grid-full-span);
   margin-top: var(--three-row);
   margin-bottom: var(--three-row);
+}
+
+
+
+
+
+.about__subtitle {
+  padding-top: var(--two-row);
+  grid-row-start: 2;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: span 8;
+  flex-direction: row;
+  column-gap: 16px;
+}
+
+.about__role {
+  align-items: end;
+}
+
+.about-subtitle__pronunciation {
+  grid-row-start: 3;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: span 4;
+  padding-top: 4px;
+}
+
+.about-subtitle__intro {
+  padding-top: 16px;
+  grid-row-start: 4;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: span 8;
+}
+
+.about-subtitle__intro > ul > * {
+  color: var(--arjan-white-tertiary);
+  padding-bottom: 4px;
+}
+
+.about-subtitle__personality {
+  margin-top: var(--one-row);
+  grid-row-start: 5;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: 5;
+  background-color: var(--arjan-orange-primary);
+  border-width: 2px;
+  border-left-width: 4px;
+  border-right-width: 4px;
+  border-style: solid;
+  border-color: var(--arjan-orange-primary);
+}
+
+.about__text--personality {
+  padding-top: 4px;
+  grid-row-start: 6;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: span 8;
+}
+
+.about__text--personality > ul > * {
+  color: var(--arjan-white-tertiary);
+  padding-bottom: 4px;
+}
+
+.about__photo {
+  grid-row-start: 7;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: span 8;
+  padding-top: var(--three-row);
+  overflow-y: clip;
+}
+
+.about-photo__subject {
+  width: 100%;
+  height: 110%;
+  object-fit: cover;
+  object-position: top;
+  transform: scale(1.25);
+}
+
+.about-photo__background {
+  height: calc((var(--inner-grid-column-width) * 8) + (var(--inner-grid-gap) * 8));
 }
 
 /* ------------------------------------------------------------------------
