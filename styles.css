@@ -2379,4 +2379,61 @@ p {
     grid-column-start: 24;
     grid-column-end: span 5;
   }
+
+  .portfolio__title {
+    grid-column-end: span 12;
+  }
+
+  .portfolio__description {
+    grid-column-end: span 12;
+    grid-row-end: span 4;
+  }
+
+  .portfolio__metadata {
+    grid-column-start: 18;
+  }
+
+  .portfolio__metadata--society {
+    grid-row-start: 4;
+  }
+
+  .portfolio__date-subtitle {
+    padding-top: 0;
+    grid-column-start: 2;
+  }
+  
+  .portfolio__type-subtitle {
+    padding-top: 0;
+    grid-column-start: 8;
+  }
+
+  .portfolio__date-content {
+    padding-top: 0;
+    grid-column-start: 2;
+  }
+  
+  .portfolio__type-content {
+    padding-top: 0;
+    grid-column-start: 8;
+  }
+
+  .portfolio__role-subtitle {
+    padding-top: 0;
+    grid-column-start: 2;
+  }
+  
+  .portfolio__stack-subtitle {
+    padding-top: 0;
+    grid-column-start: 8;
+  }
+
+  .portfolio__role-content {
+    padding-top: 0;
+    grid-column-start: 2;
+  }
+  
+  .portfolio__stack-content {
+    padding-top: 0;
+    grid-column-start: 8;
+  }
 }
