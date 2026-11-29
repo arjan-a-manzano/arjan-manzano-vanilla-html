@@ -2319,4 +2319,64 @@ p {
     grid-row-start: 3;
     grid-column-start: 24;
   }
+
+  .awards__years {
+    grid-column-start: -6;
+  }
+
+  .awards__list {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+  }
+
+  .grade-eleven-awards__honors {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 10;
+    grid-column-end: span 5;
+  }
+
+  .grade-eleven-awards__specialization {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 17;
+    grid-column-end: span 5;
+  }
+
+  .specialization-awards__subtitle {
+    padding-top: 0;
+  }
+
+  .grade-eleven-awards__values {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 24;
+    grid-column-end: span 5;
+  }
+
+  .values-awards__subtitle {
+    padding-top: 0;
+  }
+
+  .grade-twelve-awards__honors {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 10;
+    grid-column-end: span 5;
+  }
+
+  .grade-twelve-awards__specialization {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 17;
+    grid-column-end: span 5;
+  }
+
+  .grade-twelve-awards__values {
+    display: flex;
+    flex-direction: column;
+    grid-column-start: 24;
+    grid-column-end: span 5;
+  }
 }
