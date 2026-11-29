@@ -1950,15 +1950,15 @@ p {
   flex-shrink: 0;
 }
 
-.portfolio__society-carousel {
+.portfolio__carousel--society {
   grid-row-start: 2;
 }
 
-.portfolio__society-title {
+.portfolio__title--society {
   grid-row-start: 3;
 }
 
-.portfolio__society-description {
+.portfolio__description--society {
   grid-row-start: 4;
 }
 
@@ -1967,39 +1967,39 @@ p {
   grid-column: 1 / -1;
 }
 
-.portfolio__society-metadata {
+.portfolio__metadata--society {
   grid-row-start: 5;
 }
 
-.portfolio__society-date-subtitle {
+.portfolio__date-subtitle--society {
   grid-row-start: 1;
 }
 
-.portfolio__society-type-subtitle {
+.portfolio__type-subtitle--society {
   grid-row-start: 1;
 }
 
-.portfolio__society-date-content {
+.portfolio__date-content--society {
   grid-row-start: 2;
 }
 
-.portfolio__society-type-content {
+.portfolio__type-content--society {
   grid-row-start: 2;
 }
 
-.portfolio__society-role-subtitle {
+.portfolio__role-subtitle--society {
   grid-row-start: 3;
 }
 
-.portfolio__society-stack-subtitle {
+.portfolio__stack-subtitle--society {
   grid-row-start: 3;
 }
 
-.portfolio__society-role-content {
+.portfolio__role-content--society {
   grid-row-start: 4;
 }
 
-.portfolio__society-stack-content {
+.portfolio__stack-content--society {
   grid-row-start: 4;
 }
 
