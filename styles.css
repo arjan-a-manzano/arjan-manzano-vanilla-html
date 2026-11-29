@@ -1672,6 +1672,16 @@ p {
   padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
+.inner-grid--contacts {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-one-row);
+}
+
+.inner-grid--footer {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-one-row);
+}
+
 /* ==========================================================================
    INNER GRID
    ========================================================================== */
