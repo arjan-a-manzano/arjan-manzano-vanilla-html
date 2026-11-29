@@ -2044,9 +2044,8 @@ p {
 }
 
 .portfolio__carousel {
-  width: calc(100vw - calc((var(--outer-border-width) + 1px) * 2));
-  margin-left: 50%;
-  transform: translateX(-49.75%);
+  width: calc(100% + calc(var(--inner-grid-padding) * 2) + calc(2px * 2));
+  transform: translateX(calc(calc(var(--inner-grid-padding) + 2px) * -1));
   column-gap: 8px;
 }
 
@@ -2350,11 +2349,6 @@ p {
     padding-left: var(--inner-grid-padding);
     padding-right: var(--inner-grid-padding);
 
-  }
-
-  /* TODO: fix width of carousel container */
-  .portfolio__carousel {
-    display: none;
   }
 }
 
