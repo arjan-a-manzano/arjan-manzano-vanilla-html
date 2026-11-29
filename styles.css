@@ -2406,7 +2406,7 @@ body {
   .navbar__inner-content nav {
     height: 100%;
     row-gap: 20px;
-    overflow-y: scroll;
+    overflow-y: auto;
   }
 
   .grid-border-design__container--navbar {
@@ -2473,6 +2473,25 @@ body {
     grid-template-rows: var(--outer-border-width) 1fr var(--outer-border-width);
   }
 
+
+  .grid-border-design__container--navbar {
+    grid-template-columns: calc(256px - var(--outer-border-width)) var(--outer-border-width);
+  }
+
+  .navbar {
+    width: 256px;
+    max-height: 460px;
+  }
+
+  .logo {
+    font-size: var(--text-2xl);
+    line-height: 1;
+    padding-bottom: 48px;
+  }
+
+  .navbar__inner-content {
+    padding: 32px;
+  }
 
 
   .about__intro {
