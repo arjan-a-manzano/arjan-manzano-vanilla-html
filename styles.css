@@ -1865,6 +1865,8 @@ p {
 
 .education__shs-logo {
   grid-row-start: 2;
+  max-height: 150px;
+  width: auto;
 }
 
 .education__shs-subtitle {
@@ -1879,6 +1881,8 @@ p {
   grid-row-start: 4;
   grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: span 7;
+  max-height: 150px;
+  width: auto;
 }
 
 .education__college-subtitle {
@@ -1903,6 +1907,8 @@ p {
 
 .awards__logo {
   grid-row-start: 2;
+  max-height: 150px;
+  width: auto;
 }
 
 /* Not device specific */
