@@ -2039,6 +2039,19 @@ p {
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
 
+.portfolio__inner-grid > div:first-child {
+  padding-top: var(--one-row);
+  padding-bottom: var(--two-row);
+}
+
+.portfolio__inner-grid > div:last-child {
+  padding-bottom: var(--three-row);
+}
+
+.portfolio__inner-grid > div:not(:first-child):not(:last-child) {
+  padding-bottom: var(--two-row);
+}
+
 .portfolio__section-title {
   grid-row-start: 1;
 }
@@ -2047,6 +2060,7 @@ p {
   width: calc(100% + calc(var(--inner-grid-padding) * 2) + calc(2px * 2));
   transform: translateX(calc(calc(var(--inner-grid-padding) + 2px) * -1));
   column-gap: 8px;
+  grid-row-start: 2;
 }
 
 .portfolio__carousel-image {
@@ -2056,15 +2070,11 @@ p {
   flex-shrink: 0;
 }
 
-.portfolio__carousel--society {
-  grid-row-start: 2;
-}
-
-.portfolio__title--society {
+.portfolio__title {
   grid-row-start: 3;
 }
 
-.portfolio__description--society {
+.portfolio__description {
   grid-row-start: 4;
 }
 
@@ -2073,39 +2083,39 @@ p {
   grid-column: 1 / -1;
 }
 
-.portfolio__metadata--society {
+.portfolio__metadata {
   grid-row-start: 5;
 }
 
-.portfolio__date-subtitle--society {
+.portfolio__date-subtitle {
   grid-row-start: 1;
 }
 
-.portfolio__type-subtitle--society {
+.portfolio__type-subtitle {
   grid-row-start: 1;
 }
 
-.portfolio__date-content--society {
+.portfolio__date-content {
   grid-row-start: 2;
 }
 
-.portfolio__type-content--society {
+.portfolio__type-content {
   grid-row-start: 2;
 }
 
-.portfolio__role-subtitle--society {
+.portfolio__role-subtitle {
   grid-row-start: 3;
 }
 
-.portfolio__stack-subtitle--society {
+.portfolio__stack-subtitle {
   grid-row-start: 3;
 }
 
-.portfolio__role-content--society {
+.portfolio__role-content {
   grid-row-start: 4;
 }
 
-.portfolio__stack-content--society {
+.portfolio__stack-content {
   grid-row-start: 4;
 }
 
