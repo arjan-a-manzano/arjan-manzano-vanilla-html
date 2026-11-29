@@ -2040,16 +2040,16 @@ p {
    ------------------------------------------------------------------------ */
 
 .portfolio__inner-grid > div:first-child {
-  padding-top: var(--one-row);
-  padding-bottom: var(--two-row);
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  padding-bottom: var(--inner-grid-vertical-pad-two-row);
 }
 
 .portfolio__inner-grid > div:last-child {
-  padding-bottom: var(--three-row);
+  padding-bottom: var(--inner-grid-vertical-pad-three-row);
 }
 
 .portfolio__inner-grid > div:not(:first-child):not(:last-child) {
-  padding-bottom: var(--two-row);
+  padding-bottom: var(--inner-grid-vertical-pad-two-row);
 }
 
 .portfolio__section-title {
