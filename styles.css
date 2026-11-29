@@ -1789,6 +1789,20 @@ p {
   line-height: 0.9;
 }
 
+.hero__proposition {
+  font-size: var(--text-lg);
+  font-weight: bold;
+  line-height: var(--line-height-xl);
+  grid-column-start: 2;
+  grid-column-end: span 6;
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+  width: 90%;
+}
+
+.hero__proposition span {
+  white-space: nowrap;
+}
+
 /* ------------------------------------------------------------------------
    REFACTOR: MOVING TO MEDIA QUERIES
    ------------------------------------------------------------------------ */
