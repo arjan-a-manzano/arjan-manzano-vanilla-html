@@ -1652,6 +1652,11 @@ p {
   padding: var(--inner-grid-padding)
 }
 
+.inner-grid--hero {
+  grid-auto-rows: min-content;
+  grid-template-rows: min-content;
+}
+
 .inner-grid--about {
   padding-top: var(--inner-grid-vertical-pad-one-row);
   padding-bottom: 0;
@@ -2396,6 +2401,11 @@ body {
 
   .grid-border-vertical {
     border-left-style: none;
+  }
+
+  .inner-grid--hero {
+    grid-template-rows: auto;
+    grid-auto-rows: auto;
   }
 
   .navbar__inner-content {
