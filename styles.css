@@ -1835,6 +1835,7 @@ p {
 .about-subtitle__intro > ul > * {
   color: var(--arjan-white-tertiary);
   padding-bottom: 4px;
+  text-wrap: pretty;
 }
 
 .about__personality {
@@ -1862,6 +1863,7 @@ p {
 .about__text--personality > ul > * {
   color: var(--arjan-white-tertiary);
   padding-bottom: 4px;
+  text-wrap: pretty;
 }
 
 .about__photo {
@@ -2356,7 +2358,7 @@ p {
   }
 }
 
-@media screen and (min-width: 1536px) {
+@media screen and (min-width: 1280px) {
   :root {
     --total-padding-with-navbar: calc(
       256px +
@@ -2380,6 +2382,30 @@ p {
     grid-template-columns: 256px 1fr var(--outer-border-width);
     grid-template-rows: var(--outer-border-width) 1fr var(--outer-border-width);
   }
+
+
+
+  .about__intro {
+    grid-column-start: 13;
+    grid-column-end: span 8;
+  }
+
+  .about__personality {
+    grid-column-start: 22;
+    grid-column-end: span 8;
+  }
+
+  .about__photo {
+    padding-top: var(--five-row);
+    grid-column-end: span 12;
+  }
+
+  .about-photo__background {
+    height: calc((var(--inner-grid-column-width) * 12) + (var(--inner-grid-gap) * 12));
+  }
+
+
+
 
   .skills__interpersonal-title {
     padding-top: var(--two-row);
