@@ -2225,6 +2225,24 @@ p {
   grid-row-start: 3;
 }
 
+
+
+.page__main-container {
+  max-width: 1536px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body {
+  background-color: var(--arjan-blue-primary);
+}
+
+.page__main-container > section:not(:last-child) {
+  border-bottom-color: var(--arjan-white-primary-50pc);
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+}
+
 @media screen and (min-width: 640px) {
   :root {
     --subcolumns: 16;
@@ -2343,7 +2361,7 @@ p {
 
     --inner-grid-column-width: calc(
       (
-        100cqw -
+        min(100cqw, 1536px) -
         var(--total-padding-with-navbar) -
         var(--subcolumns) * var(--inner-grid-gap)
       ) / var(--subcolumns)
@@ -2635,5 +2653,16 @@ p {
 
   .contacts__github-title {
     grid-column-start: -12;
+  }
+}
+
+@media screen and (min-width: 1536px) {
+  .page__main-container {
+    border-left-color: var(--arjan-white-primary-50pc);
+    border-left-style: solid;
+    border-left-width: 2px;
+    border-right-color: var(--arjan-white-primary-50pc);
+    border-right-style: solid;
+    border-right-width: 2px;
   }
 }
