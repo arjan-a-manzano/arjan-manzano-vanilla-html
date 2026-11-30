@@ -2133,10 +2133,15 @@ p {
   transform: translateX(calc(calc(var(--inner-grid-padding) + 2px) * -1));
   column-gap: 8px;
   grid-row-start: 2;
+  overflow-x: scroll;
 }
 
 .portfolio__carousel--single-image {
-  overflow-x: auto;
+  overflow-x: clip;
+}
+
+.portfolio__carousel--society {
+  padding-top: var(--inner-grid-vertical-pad-two-row);
 }
 
 .portfolio__carousel--single-image a {
