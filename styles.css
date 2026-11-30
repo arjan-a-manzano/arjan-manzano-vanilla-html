@@ -2428,7 +2428,7 @@ header a:hover {
     grid-template-rows: var(--outer-border-width) 1fr var(--outer-border-width);
   }
 
-  .grid-border-vertical {
+  .navbar .grid-border-vertical {
     border-left-style: none;
   }
 
