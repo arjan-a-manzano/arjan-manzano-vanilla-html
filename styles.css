@@ -2137,7 +2137,7 @@ p {
   overflow-x: auto;
 }
 
-.portfolio__carousel--single-image img {
+.portfolio__carousel--single-image a {
   margin-left: auto;
   margin-right: auto;
 }
