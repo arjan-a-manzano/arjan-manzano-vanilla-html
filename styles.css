@@ -2274,45 +2274,57 @@ p {
   align-items: end;
 }
 
-.contacts__resume-icon {
+.contacts__resume-title {
   grid-row-start: 3;
-  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 1) * -1);
-  grid-column-end: span 1;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 3) * -1);
+  grid-column-end: span 3;
 }
 
-.contacts__resume-title {
+.contacts__linkedin-title {
   grid-row-start: 4;
   grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 3) * -1);
   grid-column-end: span 3;
 }
 
-.contacts__linkedin-icon {
-  grid-row-start: 5;
-  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 1) * -1);
-  grid-column-end: span 1;
-}
-
-.contacts__linkedin-title {
-  grid-row-start: 6;
-  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 3) * -1);
-  grid-column-end: span 3;
-}
-
-.contacts__github-icon {
-  grid-row-start: 5;
-  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 4) * -1);
-  grid-column-end: span 1;
-}
-
 .contacts__github-title {
-  grid-row-start: 6;
+  grid-row-start: 4;
   grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 6) * -1);
   grid-column-end: span 3;
 }
 
+.contacts__icon::before {
+  width: 24px !important;
+  height: 24px !important;
+  color: var(--arjan-orange-primary);
+}
 
+.contacts__title {
+  padding-top: var(--inner-grid-vertical-pad-one-row);
+}
 
+.contacts__resume-title:visited,
+.contacts__linkedin-title:visited,
+.contacts__github-title:visited {
+  color: var(--arjan-blue-primary);
+}
 
+.contacts__resume-title:hover i::before,
+.contacts__linkedin-title:hover i::before,
+.contacts__github-title:hover i::before {
+  color: var(--arjan-blue-primary);
+}
+
+.contacts__resume-title:hover p,
+.contacts__linkedin-title:hover p ,
+.contacts__github-title:hover p {
+  color: var(--arjan-orange-primary);
+}
+
+.contacts__resume-title:hover,
+.contacts__linkedin-title:hover ,
+.contacts__github-title:hover {
+  text-decoration-color: var(--arjan-orange-primary);
+}
 
 /* ------------------------------------------------------------------------
    REFACTOR: MOVING TO MEDIA QUERIES
@@ -2463,7 +2475,16 @@ header a:hover {
     grid-row-start: 1;
   }
 
+  .contacts__resume-title {
+    grid-row-start: 2;
+  }
 
+  .contacts__linkedin-title,
+  .contacts__github-title {
+    grid-row-start: 3;
+  }
+
+  
   .footer__navlinks {
     grid-column-start: 6;
     grid-column-end: calc(var(--inner-grid-left-start-column) * -1);
