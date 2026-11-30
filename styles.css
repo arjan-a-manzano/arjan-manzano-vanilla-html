@@ -1815,10 +1815,13 @@ p {
    ------------------------------------------------------------------------ */
 
 .tagline__text {
-  grid-column-start: var(--inner-grid-left-start-column);
-  grid-column-end: var(--inner-grid-full-span);
-  margin-top: var(--three-row);
-  margin-bottom: var(--three-row);
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  grid-column-start: 1;
+  grid-column-end: calc(var(--inner-grid-left-start-column) * -1);
+  padding-top: var(--inner-grid-vertical-pad-three-row);
+  padding-bottom: calc(var(--inner-grid-gap) * 2);
 }
 
 
@@ -2302,7 +2305,9 @@ body {
     padding-top: var(--two-row);
   }
 
-
+  .tagline__text {
+    font-size: var(--text-3xl);
+  }
 
   .about__intro {
     grid-column-start: calc(var(--inner-grid-left-start-column) + 1);
@@ -2512,6 +2517,11 @@ body {
 
   .hero__proposition {
     grid-column-start: var(--inner-grid-padded-left-start-column);
+  }
+
+  .tagline__text {
+    font-size: var(--text-4xl);
+    padding-top: calc(var(--inner-grid-padding) + var(--five-row) + calc(var(--inner-grid-gap) * 5));
   }
 
   
