@@ -2371,6 +2371,10 @@ header a:hover {
   .contacts__email-container {
     grid-row-start: 1;
   }
+
+  .contacts__email-instruction {
+    grid-row-start: 1;
+  }
 }
 
 @media only screen and (min-width: 768px) and (orientation: portrait) and (max-width: 1023px) {
