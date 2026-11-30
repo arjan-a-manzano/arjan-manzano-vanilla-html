@@ -31,7 +31,7 @@
                         </a>
                     </h1>
 
-                    <nav class="flex flex-col">
+                    <nav class="flex flex-col" aria-label="Footer navigation">
                         <a href="#about">About Me</a>
                         <a href="#skills">Skills</a>
                         <a href="#education">Education</a>
@@ -54,7 +54,7 @@
                 <div class="bg-blue-primary col-start-3 row-start-1" aria-hidden="true"></div>
 
                 <div class="navbar__inner-content h-full w-full flex flex-row col-start-2 row-start-2 border-2px border-white-primary-25pc bg-blue-primary">
-                    <nav class="flex flex-row">
+                    <nav class="flex flex-row" aria-label="Footer navigation">
                         <a href="#" class="navbar__logo--mobile">
                             <h1>
                                 Arjan<br>
@@ -141,7 +141,7 @@
                 </div>
             </section>
 
-            <section id="about" class="w-full h-full bg-blue-primary">
+            <section id="about" class="w-full h-full bg-blue-primary" aria-labelledby="about-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-white-primary-25pc" aria-hidden="true"></div>
@@ -149,7 +149,7 @@
                     <div class="col-start-3 row-start-1" aria-hidden="true"></div>
 
                     <div class="inner-grid inner-grid--about h-fit w-full grid col-start-2 row-start-2 border-2px border-white-primary-25pc overflow-y-clip">
-                        <h2 class="about__section-title w-full h-full text-orange-primary text-right col-span-inner-grid-full section-title-size-override">Welcome!</h2>
+                        <h2 id="about-title" class="about__section-title w-full h-full text-orange-primary text-right col-span-inner-grid-full section-title-size-override">Welcome!</h2>
                         
                         <div class="about__intro flex flex-col">
                             <div class="about-intro__title flex flex-col">
@@ -201,7 +201,7 @@
                 </div>
             </section>
 
-            <section id="skills" class="w-full h-full bg-orange-primary">
+            <section id="skills" class="w-full h-full bg-orange-primary" aria-labelledby="skills-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-yellow-primary-75pc" aria-hidden="true"></div>
@@ -209,7 +209,7 @@
                     <div class="col-start-3 row-start-1" aria-hidden="true"></div>
 
                     <div class="inner-grid inner-grid--skills h-full w-full grid col-start-2 row-start-2 border-2px border-yellow-primary-75pc overflow-y-clip">
-                        <h2 class="skills__section-title w-full h-full col-span-inner-grid-full section-title-size-override text-blue-primary">SKILLS</h2>
+                        <h2 id="skills-title" class="skills__section-title w-full h-full col-span-inner-grid-full section-title-size-override text-blue-primary">SKILLS</h2>
 
                         <h3 class="skills__personal-title w-full h-full skip-two-row col-span-inner-grid-left-mobile col-span-inner-grid-padded-left-tablet">
                             <i class="iconoir-user"></i>
@@ -316,7 +316,7 @@
                 </div>
             </section>
 
-            <section id="education" class="w-full h-full bg-yellow-primary">
+            <section id="education" class="w-full h-full bg-yellow-primary" aria-labelledby="education-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-orange-primary-25pc" aria-hidden="true"></div>
@@ -324,7 +324,7 @@
                     <div class="col-start-3 row-start-1" aria-hidden="true"></div>
 
                     <div class="inner-grid inner-grid--education h-fit w-full grid col-start-2 row-start-2 border-2px border-orange-primary-25pc overflow-y-clip">
-                        <h2 class="education__section-title w-full h-full col-span-inner-grid-full section-title-size-override text-orange-primary">EDUCATION</h2>
+                        <h2 id="education-title" class="education__section-title w-full h-full col-span-inner-grid-full section-title-size-override text-orange-primary">EDUCATION</h2>
 
                         <img class="education__shs-logo w-full h-fit skip-two-row col-span-inner-grid-left-mobile col-span-inner-grid-padded-left-tablet" src="/about/CIIT_SHS-Logo-Blue.webp" alt="Logo of CIIT Senior High School in white color"></img>
 
@@ -371,8 +371,7 @@
                 </div>
             </section>
 
-            <!-- TODO: change palette for Awards section to Melonade Yellow -->
-            <section id="awards" class="w-full h-full bg-blue-primary">
+            <section id="awards" class="w-full h-full bg-blue-primary" aria-labelledby="awards-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-white-primary-25pc" aria-hidden="true"></div>
@@ -380,7 +379,7 @@
                     <div class="col-start-3 row-start-1" aria-hidden="true"></div>
 
                     <div class="inner-grid inner-grid--awards h-full w-full grid col-start-2 row-start-2 border-2px border-white-primary-25pc overflow-y-clip">
-                        <h2 class="awards__section-title w-full h-full text-orange-primary text-center col-span-inner-grid-full section-title-size-override">AWARDS</h2>
+                        <h2 id="awards-title" class="awards__section-title w-full h-full text-orange-primary text-center col-span-inner-grid-full section-title-size-override">AWARDS</h2>
 
                         <img class="awards__logo w-full h-fit skip-two-row col-span-inner-grid-left-mobile" src="/about/CIIT_SHS_Logo.webp" alt="Logo of CIIT Senior High School in white color"></img>
 
@@ -476,7 +475,7 @@
                 </div>
             </section>
 
-            <section id="portfolio" class="w-full h-full bg-blue-primary">
+            <section id="portfolio" class="w-full h-full bg-blue-primary" aria-labelledby="portfolio-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-white-primary-25pc" aria-hidden="true"></div>
@@ -490,7 +489,7 @@
                         ==========================================================================
                         -->
                         <div class="inner-grid h-full w-full grid">
-                            <h2 class="portfolio__section-title w-full h-full text-orange-primary text-right col-span-inner-grid-full section-title-size-override">PORTFOLIO</h2>
+                            <h2 id="portfolio-title"  class="portfolio__section-title w-full h-full text-orange-primary text-right col-span-inner-grid-full section-title-size-override">PORTFOLIO</h2>
 
                             <!-- NOTE: flex-shrink ☕ -->
                             <div class="portfolio__carousel portfolio__carousel--single-image portfolio__carousel--society flex h-full col-span-full">
@@ -784,7 +783,7 @@
                 </div>
             </section>
 
-            <section id="collaborate" class="w-full h-full bg-yellow-primary">
+            <section id="collaborate" class="w-full h-full bg-yellow-primary" aria-labelledby="collaborate-title">
                 <div class="grid-border-design__container w-full h-full grid">
                     <div class="col-start-1 row-start-1" aria-hidden="true"></div>
                     <div class="grid-border-vertical col-start-2 row-start-1 border-orange-primary-50pc" aria-hidden="true"></div>
@@ -792,7 +791,7 @@
                     <div class="col-start-3 row-start-1" aria-hidden="true"></div>
 
                     <div class="inner-grid inner-grid--contacts h-full w-full grid col-start-2 row-start-2 border-2px border-orange-primary-50pc overflow-y-clip">
-                        <h2 class="contacts__section-title w-full h-full text-orange-primary text-right text-lg col-span-inner-grid-full">(COLLABORATE)</h2>
+                        <h2 id="collaborate-title" class="contacts__section-title w-full h-full text-orange-primary text-right text-lg col-span-inner-grid-full">(COLLABORATE)</h2>
 
                         <p class="contacts__email-instruction w-full h-full text-blue-primary text-sm font-bold flex">
                             Tap or
