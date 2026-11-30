@@ -1771,6 +1771,11 @@ p {
 
 
 
+.section-title-size-override {
+  font-size: var(--text-3xl);
+  font-weight: bold;
+  line-height: var(--line-height-3xl);
+}
 
 /* ------------------------------------------------------------------------
    REFACTOR: MOVING TO MEDIA QUERIES
