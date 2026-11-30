@@ -1693,7 +1693,6 @@ p {
 
 .inner-grid--footer {
   padding-top: var(--inner-grid-vertical-pad-one-row);
-  padding-bottom: var(--inner-grid-vertical-pad-one-row);
 }
 
 /* ==========================================================================
@@ -2252,6 +2251,7 @@ p {
 
 .footer__disclosure {
   grid-row-start: 3;
+  max-width: 350px;
 }
 
 
