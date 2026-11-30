@@ -485,6 +485,48 @@ p {
 
 
 
+.h1-margin-top {
+  margin-top: var(--margin-top-h1);
+}
+
+.h1-margin-bottom {
+  margin-bottom: var(--margin-bottom-h1);
+}
+
+.h2-margin-top {
+  margin-top: var(--margin-top-h2);
+}
+
+.h2-margin-bottom {
+  margin-bottom: var(--margin-bottom-h2);
+}
+
+.h3-margin-top {
+  margin-top: var(--margin-top-h3);
+}
+
+.h3-margin-bottom {
+  margin-bottom: var(--margin-bottom-h3);
+}
+
+.h4-margin-top {
+  margin-top: var(--margin-top-h4);
+}
+
+.h4-margin-bottom {
+  margin-bottom: var(--margin-bottom-h4);
+}
+
+.p-margin-top {
+  margin-top: var(--margin-top-p);
+}
+
+.p-margin-bottom {
+  margin-bottom: var(--margin-bottom-p);
+}
+
+
+
 /* ==========================================================================
    FONT WEIGHT UTILITIES
    ========================================================================== */
