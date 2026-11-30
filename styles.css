@@ -2343,6 +2343,18 @@ p {
   row-gap: 24px;
 }
 
+.footer__navlinks a,
+.footer__navlinks a:visited,
+.footer__navlinks a:hover,
+.footer__navlinks a:active {
+  color: var(--arjan-white-primary);
+}
+
+.footer__navlinks a:hover {
+  text-decoration: none;
+}
+
+
 .footer__logo {
   grid-row-start: 2;
   line-height: 0.9;
