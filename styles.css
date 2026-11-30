@@ -1695,7 +1695,8 @@ p {
   grid-template-rows: auto;
   grid-auto-rows: auto;
   gap: var(--inner-grid-gap);
-  padding: var(--inner-grid-padding)
+  padding: var(--inner-grid-padding);
+  overflow-x: hidden;
 }
 
 .inner-grid--hero {
@@ -2341,6 +2342,7 @@ p {
   grid-row-start: 2;
   line-height: 0.9;
   font-size: var(--text-4xl);
+  white-space: nowrap;
 }
 
 .footer__disclosure {
