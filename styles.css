@@ -2133,6 +2133,15 @@ p {
   grid-row-start: 2;
 }
 
+.portfolio__carousel--single-image {
+  overflow-x: auto;
+}
+
+.portfolio__carousel--single-image img {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .portfolio__carousel-image {
   height: auto;
   aspect-ratio: 16 / 9;
