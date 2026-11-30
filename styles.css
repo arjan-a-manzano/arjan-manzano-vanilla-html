@@ -278,10 +278,10 @@
   --text-3xl: 3.25rem;
   --text-4xl: 4.25rem;
   --text-5xl: 5.5rem;
-  /* --text-6xl: ;
-  --text-7xl: ;
-  --text-8xl: ;
-  --text-9xl: ; */
+  --text-6xl: 7.25rem;   /* 116px */
+  --text-7xl: 9.75rem;   /* 156px */
+  --text-8xl: 13rem;     /* 208px */
+  --text-9xl: 17.5rem;   /* 280px */
 
 
   /* ------------------------------------------------------------------------
@@ -293,7 +293,11 @@
   --line-height-xl: 1.2;
   --line-height-2xl: 1.15;
   --line-height-3xl: 1.1;
-  --line-height-4xl: 1.25;
+  --line-height-4xl: 1.1;
+  --line-height-6xl: 1.1;
+  --line-height-7xl: 1.1;
+  --line-height-8xl: 1.1;
+  --line-height-9xl: 1.1;
 
 
   /* ------------------------------------------------------------------------
