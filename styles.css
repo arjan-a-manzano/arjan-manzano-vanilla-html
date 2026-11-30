@@ -1835,7 +1835,7 @@ p {
   background-size: cover;
   background-repeat: no-repeat;
   min-height: 667px;
-  background-position-y: 35%;
+  background-position-y: 25%;
   /* NOTE: no need for media query variant for min-height */
 }
 
