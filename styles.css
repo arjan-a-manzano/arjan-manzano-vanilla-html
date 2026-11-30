@@ -1696,7 +1696,7 @@ p {
   grid-auto-rows: auto;
   gap: var(--inner-grid-gap);
   padding: var(--inner-grid-padding);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .inner-grid--hero {
