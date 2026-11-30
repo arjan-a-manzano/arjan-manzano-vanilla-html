@@ -2162,37 +2162,37 @@ p {
 
 .contacts__email-container {
   grid-row-start: 2;
-  grid-row-end: span 4;
-  grid-column: 1 / -1;
+  grid-column-start: var(--inner-grid-left-start-column);
+  grid-column-end: var(--inner-grid-full-span);
 }
 
-.email-container__line {
-  line-height: 0.75;
-  grid-column-end: span 10;
+.contacts__email-container a, 
+.contacts__email-container a:visited {
+  color: var(--arjan-orange-primary);
+  text-decoration: none;
 }
 
-.email-container__line-one {
-  grid-row-start: 1;
+.contacts__email-container span {
+  font-size: var(--text-3xl);
+  font-weight: bold;
+  line-height: 0.9;
+  color: var(--arjan-orange-primary)
 }
 
-.email-container__line-two {
-  grid-row-start: 2;
-}
-
-.email-container__line-three {
-  grid-row-start: 3;
-}
-
+.email-container__line-three,
 .email-container__line-four {
-  grid-row-start: 4;
+  /* 🤖 */
+  display: inline-block;
+  width: 100%;
+  text-align: right;
 }
 
 
 .contacts__email-instruction {
   grid-row-start: 2;
-  grid-row-end: span 4;
   grid-column-start: var(--inner-grid-left-start-column);
   grid-column-end: span 4;
+  align-items: end;
 }
 
 .contacts__resume-icon {
@@ -2362,6 +2362,10 @@ header a:hover {
 
   .portfolio__carousel-image {
     width: 75vw;
+  }
+
+  .contacts__email-container span {
+    font-size: var(--text-4xl);
   }
 
   .contacts__email-container {
@@ -2775,6 +2779,8 @@ header a:hover {
 
   .contacts__linkedin-title {
     grid-column-start: -8;
+  .contacts__email-container span {
+    font-size: var(--text-5xl);
   }
 
   .contacts__github-icon {
