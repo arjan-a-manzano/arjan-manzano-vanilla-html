@@ -2672,7 +2672,7 @@ header a:hover {
   }
 
   .inner-grid--footer {
-    padding-bottom: var(--inner-grid-vertical-pad-one-row);
+    padding-bottom: 0;
   }
 }
 
