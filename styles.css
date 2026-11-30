@@ -2353,6 +2353,8 @@ p {
 .footer__disclosure {
   grid-row-start: 3;
   max-width: 350px;
+  padding-top: var(--margin-top-p);
+  padding-bottom: var(--margin-bottom-p);
 }
 
 
