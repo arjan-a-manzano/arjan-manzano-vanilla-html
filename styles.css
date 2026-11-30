@@ -2289,6 +2289,8 @@ p {
 
 .footer__logo {
   grid-row-start: 2;
+  line-height: 0.9;
+  font-size: var(--text-4xl);
 }
 
 .footer__disclosure {
@@ -2422,6 +2424,10 @@ header a:hover {
   .footer__navlinks {
     grid-column-start: 6;
     grid-column-end: calc(var(--inner-grid-left-start-column) * -1);
+  }
+
+  .footer__logo {
+    font-size: var(--text-5xl);
   }
 }
 
