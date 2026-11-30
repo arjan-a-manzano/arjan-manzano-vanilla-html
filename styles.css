@@ -2271,6 +2271,28 @@ body {
   display: none;
 }
 
+header a {
+  font-weight: bold;
+  color: var(--arjan-white-primary);
+}
+
+a:visited {
+  color: var(--arjan-white-primary);
+}
+
+header a:hover {
+  color: var(--arjan-yellow-primary);
+}
+
+.navbar__logo a {
+  text-decoration: none;
+  color: var(--arjan-orange-primary);
+}
+
+.navbar__logo a:hover {
+  color: var(--arjan-orange-primary);
+}
+
 @media screen and (min-width: 640px) {
   :root {
     --subcolumns: 16;
@@ -2435,7 +2457,7 @@ body {
     grid-template-rows: var(--outer-border-width) minmax(0, 1fr) var(--outer-border-width);
   }
 
-  .logo {
+  .navbar__logo {
     width: 100%;
     font-size: var(--text-xl);
     line-height: 1;
@@ -2505,7 +2527,7 @@ body {
     max-height: 460px;
   }
 
-  .logo {
+  .navbar__logo {
     font-size: var(--text-2xl);
     line-height: 1;
     padding-bottom: 48px;
