@@ -2196,39 +2196,39 @@ p {
 }
 
 .contacts__resume-icon {
-  grid-row-start: 6;
-  grid-column-start: 11;
+  grid-row-start: 3;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 1) * -1);
   grid-column-end: span 1;
 }
 
 .contacts__resume-title {
-  grid-row-start: 7;
-  grid-column-start: 8;
-  grid-column-end: span 4;
+  grid-row-start: 4;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 3) * -1);
+  grid-column-end: span 3;
 }
 
 .contacts__linkedin-icon {
-  grid-row-start: 8;
-  grid-column-start: 11;
+  grid-row-start: 5;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 1) * -1);
   grid-column-end: span 1;
 }
 
 .contacts__linkedin-title {
-  grid-row-start: 9;
-  grid-column-start: 8;
-  grid-column-end: span 4;
+  grid-row-start: 6;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 3) * -1);
+  grid-column-end: span 3;
 }
 
 .contacts__github-icon {
-  grid-row-start: 8;
-  grid-column-start: 7;
+  grid-row-start: 5;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 4) * -1);
   grid-column-end: span 1;
 }
 
 .contacts__github-title {
-  grid-row-start: 9;
-  grid-column-start: 4;
-  grid-column-end: span 4;
+  grid-row-start: 6;
+  grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 6) * -1);
+  grid-column-end: span 3;
 }
 
 
@@ -2370,36 +2370,6 @@ header a:hover {
 
   .contacts__email-container {
     grid-row-start: 1;
-  }
-
-  .contacts__resume-icon {
-    grid-column-start: -3;
-    grid-column-end: span 1;
-  }
-
-  .contacts__resume-title {
-    grid-column-start: -6;
-    grid-column-end: span 4;
-  }
-
-  .contacts__linkedin-icon {
-    grid-column-start: -3;
-    grid-column-end: span 1;
-  }
-
-  .contacts__linkedin-title {
-    grid-column-start: -6;
-    grid-column-end: span 4;
-  }
-
-  .contacts__github-icon {
-    grid-column-start: -6;
-    grid-column-end: span 1;
-  }
-
-  .contacts__github-title {
-    grid-column-start: -9;
-    grid-column-end: span 4;
   }
 }
 
@@ -2763,32 +2733,16 @@ header a:hover {
     grid-column-start: 8;
   }
 
-
-
-  .contacts__resume-icon {
-    grid-column-start: -5;
-  }
-
-  .contacts__resume-title {
-    grid-column-start: -8;
-  }
-
-  .contacts__linkedin-icon {
-    grid-column-start: -5;
-  }
-
-  .contacts__linkedin-title {
-    grid-column-start: -8;
   .contacts__email-container span {
     font-size: var(--text-5xl);
   }
 
   .contacts__github-icon {
-    grid-column-start: -9;
+    grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 5) * -1);
   }
-
+  
   .contacts__github-title {
-    grid-column-start: -12;
+    grid-column-start: calc(calc(var(--inner-grid-left-start-column) + 7) * -1);
   }
 }
 
