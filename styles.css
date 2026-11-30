@@ -2719,7 +2719,7 @@ header a:hover {
     padding-bottom: 48px;
   }
 
-  .navbar__inner-content {
+  .navbar .navbar__inner-content {
     padding: 32px;
   }
 
